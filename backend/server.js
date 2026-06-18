@@ -185,11 +185,7 @@ async function startServer() {
       console.error('Error mounting Vite dev server in development:', err);
     }
   } else {
-    const distPath = path.join(process.cwd(), 'frontend', 'dist');
-    app.use(express.static(distPath));
-    app.get('*', (req, res) => {
-      res.sendFile(path.join(distPath, 'index.html'));
-    });
+  console.log('Production API mode active');
   }
 
   try {
