@@ -1,8 +1,0 @@
-{
-  "name": "Smart Placement Tracker",
-  "description": "A clean college MERN capstone project for Training & Placement Officer (TPO) student application logs, opportunities drive, and resume alignment validator tracking.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
